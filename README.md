@@ -2,7 +2,38 @@
 
 An easy-to-run demo that ranks resume PDFs against a job description using TF-IDF and cosine similarity.
 
-Live demo: run locally (backend on port 8000, frontend on port 5174)
+Live demo: run locally (backend on port 8000, frontend on port 5173)
+
+## 🚀 How to Run
+
+**Step 1: Clone the repository**
+```bash
+git clone https://github.com/Sanjai-Kumar-B/Resume-Ranker.git
+cd Resume-Ranker
+```
+
+**Step 2: Start Backend (Open Terminal 1)**
+```bash
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r backend/requirements.txt
+python -m uvicorn backend.main:app --reload --port 8000
+```
+Backend runs at: http://localhost:8000
+
+**Step 3: Start Frontend (Open Terminal 2)**
+```bash
+cd frontend
+npm install
+npm run dev
+```
+Frontend runs at: http://localhost:5173
+
+**Step 4: Test**
+- Open http://localhost:5173
+- Paste `sample_data/job_description.txt` content
+- Upload PDFs from `sample_data/`
+- Click "Rank Resumes"
 
 ## Highlights
 
