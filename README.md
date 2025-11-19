@@ -17,31 +17,55 @@ Prerequisites:
 - Python 3.11+
 - Node.js 18+
 
-1) Backend
+### 1) Clone the Repository
 
 ```powershell
-cd d:\\kishore_kd
+git clone https://github.com/Sanjai-Kumar-B/Resume-Ranker.git
+cd Resume-Ranker
+```
+
+### 2) Start the Backend (Terminal 1)
+
+```powershell
+# Create virtual environment
 python -m venv .venv
-.\\.venv\\Scripts\\Activate.ps1
+
+# Activate virtual environment
+.\.venv\Scripts\Activate.ps1
+
+# Install Python dependencies
 pip install -r backend/requirements.txt
+
+# Run the FastAPI server
 python -m uvicorn backend.main:app --reload --port 8000
 ```
 
-Backend: http://localhost:8000
+✅ Backend running at: **http://localhost:8000**
 
-2) Frontend
+### 3) Start the Frontend (Terminal 2 - New Window)
 
 ```powershell
-cd d:\\kishore_kd\\frontend
+# Navigate to frontend folder
+cd frontend
+
+# Install Node dependencies
 npm install
+
+# Start Vite dev server
 npm run dev
 ```
 
-Frontend: Vite will pick an available port (5173 or 5174). If Vite chooses 5174, open http://localhost:5174
+✅ Frontend running at: **http://localhost:5173** (or 5174 if 5173 is busy)
 
-3) Test with sample data
+### 4) Test the Application
 
-Open the app in your browser — paste `sample_data/job_description.txt` into the Job Description box and upload the PDFs in `sample_data/`.
+1. **Open** http://localhost:5173 (or 5174) in your browser
+2. **Paste** the content from `sample_data/job_description.txt` into the Job Description textarea
+3. **Upload** the 5 PDF files from `sample_data/` folder (drag & drop or click to browse)
+4. **Click** "Rank Resumes" button
+5. **View** the ranked results with match scores!
+
+Expected top result: Sarah Chen (~90-95% match)
 
 ## Project Structure
 
