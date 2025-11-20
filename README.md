@@ -4,7 +4,22 @@ An easy-to-run demo that ranks resume PDFs against a job description using TF-ID
 
 Live demo: run locally (backend on port 8000, frontend on port 5173)
 
-## 🚀 How to Run
+## ⚡ Quick Setup (Windows - Easiest Way)
+
+**For first-time setup:**
+1. Double-click `setup_backend.bat` (installs Python dependencies)
+2. Double-click `setup_frontend.bat` (installs Node dependencies)
+
+**To run the app:**
+1. Double-click `run_backend.bat` (starts backend server)
+2. Double-click `run_frontend.bat` (starts frontend server)
+3. Open http://localhost:5173 in your browser
+
+**Having issues?** See [SETUP.md](SETUP.md) for detailed troubleshooting
+
+---
+
+## 🚀 Manual Setup (All Platforms)
 
 **Step 1: Clone the repository**
 ```bash
